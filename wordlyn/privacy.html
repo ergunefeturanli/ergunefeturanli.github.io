@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wordlyn Privacy Policy</title>
+    <meta
+      name="description"
+      content="Privacy Policy for the Wordlyn mobile app by Ayane Labs."
+    />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #111214;
+        --panel: #1b1d21;
+        --text: #f3f0e8;
+        --muted: #b9b2a5;
+        --accent: #d6b35a;
+        --border: #31343a;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: radial-gradient(circle at top left, rgba(214, 179, 90, 0.14), transparent 34rem), var(--bg);
+        color: var(--text);
+        font-family: Georgia, 'Times New Roman', serif;
+        line-height: 1.65;
+      }
+
+      main {
+        width: min(48rem, calc(100% - 2rem));
+        margin: 0 auto;
+        padding: 4rem 0 5rem;
+      }
+
+      header {
+        padding-bottom: 1.5rem;
+        border-bottom: 1px solid var(--border);
+      }
+
+      h1,
+      h2 {
+        line-height: 1.15;
+      }
+
+      h1 {
+        margin: 0 0 0.75rem;
+        font-size: clamp(2.25rem, 7vw, 4rem);
+      }
+
+      h2 {
+        margin-top: 2rem;
+        font-size: 1.35rem;
+      }
+
+      p,
+      li {
+        color: var(--muted);
+        font-size: 1rem;
+      }
+
+      a {
+        color: var(--accent);
+      }
+
+      .meta {
+        margin: 0;
+        color: var(--accent);
+      }
+
+      .notice {
+        margin-top: 1.5rem;
+        padding: 1rem;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        background: var(--panel);
+      }
+
+      ul {
+        padding-left: 1.25rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="meta">Last updated: October 3, 2026</p>
+        <h1>Wordlyn Privacy Policy</h1>
+        <p>
+          This Privacy Policy explains what information the Wordlyn mobile app by Ayane Labs uses, why, and the choices you have.
+        </p>
+      </header>
+
+      <section class="notice">
+        <p>
+          Wordlyn does not require an account, login, email address, or real name to play. The app creates a random player ID on your device; it is not linked to your name, phone number, or contacts.
+        </p>
+      </section>
+
+      <section>
+        <h2>Information Stored on Your Device</h2>
+        <p>
+          Wordlyn stores your current game, Daily results, statistics, streaks, coins, language, word length, and settings on your device so the game can remember them.
+        </p>
+      </section>
+
+      <section>
+        <h2>Leaderboard and Score Backup</h2>
+        <p>
+          To run the leaderboard and to restore your scores if you reinstall the app, Wordlyn sends the following to our game server: your random player ID, your leaderboard nickname (created automatically, for example "Player4600", and changeable in the app), your scores and game statistics, your device platform (iOS or Android), app language, time zone offset, and when the app was last used.
+        </p>
+        <p>
+          Your nickname and score are shown publicly on the in-app leaderboard. The server is hosted by Vercel and the data is stored in a Turso database. We can also use your player ID to send you a coin gift inside the game.
+        </p>
+      </section>
+
+      <section>
+        <h2>Notifications</h2>
+        <p>
+          Wordlyn can remind you about the Daily puzzle. If you allow notifications, the app registers a push token (through the Expo push notification service) together with your app language and time zone offset so reminders arrive in your language at a sensible time. You can turn notifications off in the app or in your device settings at any time.
+        </p>
+      </section>
+
+      <section>
+        <h2>In-App Purchases</h2>
+        <p>
+          Coin purchases are processed by the Apple App Store or Google Play. We never receive your card or payment details. We use Adapty to confirm purchases and deliver what you bought; Adapty receives purchase details and technical device information for this purpose.
+        </p>
+        <p>
+          For Google Play purchases, our server receives Google's purchase notifications so that coins can still be delivered when a payment completes later (for example, a pending payment). For this we store the order number, product, purchase time, country, and the player ID the coins were delivered to. These records are deleted after 60 days.
+        </p>
+      </section>
+
+      <section>
+        <h2>Analytics</h2>
+        <p>
+          Wordlyn uses Google Firebase Analytics to understand how the game is played and to improve it: for example games started and finished, screens viewed, coins spent, rewarded ads watched, purchases (product and price), and app version, device model, and operating system. Firebase assigns an app instance ID. Analytics is collected only from real phones and tablets, not from test devices or development builds.
+        </p>
+      </section>
+
+      <section>
+        <h2>Advertising</h2>
+        <p>
+          Wordlyn uses Google AdMob to show ads. Ads may include banner ads during gameplay and rewarded ads when you choose to watch one, for example to earn coins.
+        </p>
+        <p>
+          Google and its partners may process information such as device identifiers, IP address, approximate location, app activity related to ad delivery, diagnostics, and advertising interaction data. This processing is handled by Google according to Google's policies.
+        </p>
+        <p>
+          Learn more about how Google uses information from apps that use its services at
+          <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.
+        </p>
+      </section>
+
+      <section>
+        <h2>Consent and Privacy Choices</h2>
+        <p>
+          In regions where consent is required, such as the European Economic Area, the United Kingdom, and Switzerland, Wordlyn may show a consent message before personalized advertising is used.
+        </p>
+        <p>
+          You can choose whether to allow personalized ads where this choice is available. If you do not allow personalized ads, ads may still be shown, but they may be less relevant.
+        </p>
+      </section>
+
+      <section>
+        <h2>iOS App Tracking Transparency</h2>
+        <p>
+          On iOS, the app may ask for permission to use Apple's advertising identifier through the App Tracking Transparency prompt. If you decline, the app will not access the IDFA for tracking.
+        </p>
+      </section>
+
+      <section>
+        <h2>Daily Configuration</h2>
+        <p>
+          Wordlyn may request a small remote configuration file to check whether the Daily word schedule requires an app update. This request is used to keep Daily challenges consistent across app versions.
+        </p>
+      </section>
+
+      <section>
+        <h2>Support Emails</h2>
+        <p>
+          If you contact us by email from the app, your email app includes your message and technical details such as app version, platform, device, operating system version, and your player code (your random player ID), so we can find your leaderboard entry or send you a coin gift. We use support emails only to respond to you.
+        </p>
+      </section>
+
+      <section id="delete-data">
+        <h2>Deleting Your Data</h2>
+        <p>
+          Wordlyn has no accounts. To ask Ayane Labs to delete your Wordlyn data from our server:
+        </p>
+        <ul>
+          <li>In Wordlyn, open Settings and tap "Email Feedback" (this adds your player code to the email), or write to <a href="mailto:ayanelabs@gmail.com">ayanelabs@gmail.com</a> and include your player code if you have it.</li>
+          <li>Ask us to delete your Wordlyn data.</li>
+        </ul>
+        <p>
+          Within 30 days we delete your leaderboard entry: your player ID, nickname, scores, game statistics backup, push token, language, and time zone offset. Google Play order records are kept for at most 60 days so that pending purchases can still be delivered, and are then deleted automatically. Analytics data held by Google Firebase is kept according to Google's retention settings. Data stored on your device is removed when you uninstall the app.
+        </p>
+      </section>
+
+      <section>
+        <h2>Children</h2>
+        <p>
+          Wordlyn is not directed to children under 13. We do not knowingly collect personal information from children. If you believe a child has provided personal information, contact us so we can review and delete it where appropriate.
+        </p>
+      </section>
+
+      <section>
+        <h2>Third-Party Services</h2>
+        <p>Wordlyn uses the following third-party services:</p>
+        <ul>
+          <li>Google AdMob and the Google Mobile Ads SDK for advertising and ad consent.</li>
+          <li>Google Firebase Analytics for game analytics.</li>
+          <li>Adapty for confirming in-app purchases.</li>
+          <li>Apple App Store and Google Play for app distribution and payments.</li>
+          <li>Expo push notification service for notification delivery.</li>
+          <li>Vercel and Turso for hosting the leaderboard server and its database.</li>
+          <li>GitHub for the static configuration file and legal pages.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Changes to This Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time. Updates will be posted on this page with a new last updated date.
+        </p>
+      </section>
+
+      <section>
+        <h2>Contact</h2>
+        <p>
+          If you have questions about this Privacy Policy, contact us at
+          <a href="mailto:ayanelabs@gmail.com">ayanelabs@gmail.com</a>.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
