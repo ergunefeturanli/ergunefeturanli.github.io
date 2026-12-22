@@ -1,6 +1,7 @@
 {
-  "_comment": "Word Atlas zorluk motoru uzaktan ayari (kural: ~/code/ZORLUK.md, oyun karti: word-search/docs/ZORLUK-KARTI.md). mode: off = sistem tamamen kapali | shadow = hesaplar ve olcume yazar, bolumu DEGISTIRMEZ | on = acik grupta bolume uygulanir. ACMA KARARI ERGUN'UN: mode'u 'on' yapmadan once golge verisiyle esikler duzeltilir. offShare = kiyas (kapali) grubunun payi. Burada verilmeyen her sayi uygulamadaki varsayilanda kalir; her sayi uygulamada guvenli araliga kirpilir. Her degisiklik word-search/docs/ZORLUK-KARTI.md 'Ayar gunlugu'ne tarih + neden ile yazilir.",
-  "schema": 1,
+  "_comment": "Word Atlas zorluk motoru uzaktan ayari, sema 2 (kural: ~/code/ZORLUK.md, oyun karti: word-search/docs/ZORLUK-KARTI.md). mode: off = kapali | shadow = hesaplar ve olcer, bolumu DEGISTIRMEZ | on = uygulanir. 'on' YALNIZ Ergun 'ac' deyince. holdBack = ayar gereken bolumlerin planla oynatilan payi (mikro kiyas); etki kanitlaninca 0.1. offShare = sistemi hic gormeyen oyuncu payi (az oyuncuda 0). Verilmeyen her sayi uygulamadaki varsayilanda kalir, her sayi guvenli araliga kirpilir. Her degisiklik kartin 'Ayar gunlugu'ne tarih + neden ile yazilir.",
+  "schema": 2,
   "mode": "shadow",
-  "offShare": 0.5
+  "offShare": 0,
+  "holdBack": 0.5
 }
